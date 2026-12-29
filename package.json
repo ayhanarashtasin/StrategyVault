@@ -1,0 +1,29 @@
+{
+  "name": "strategy-details-software",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "import:neon": "node scripts/import_to_neon.mjs"
+  },
+  "dependencies": {
+    "@vercel/functions": "^3.1.2",
+    "lucide-react": "^0.475.0",
+    "next": "^15.5.31",
+    "pg": "^8.14.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.0.17",
+    "@types/node": "^22.13.14",
+    "@types/pg": "^8.11.11",
+    "@types/react": "^19.0.12",
+    "@types/react-dom": "^19.0.4",
+    "tailwindcss": "^4.0.17",
+    "typescript": "^5.8.2"
+  }
+}
