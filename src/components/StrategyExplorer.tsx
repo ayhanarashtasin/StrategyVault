@@ -798,10 +798,10 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
               onClick={kpi.onClick}
               title={kpi.title}
               aria-pressed={kpi.active}
-              className={`press-feedback rounded-2xl border px-3.5 py-2.5 text-left backdrop-blur-md transition-all ${
+              className={`press-feedback rounded-2xl border px-3.5 py-2.5 text-left transition-colors ${
                 kpi.active
-                  ? "border-emerald-400/55 bg-emerald-500/12 ring-1 ring-emerald-400/30"
-                  : "border-white/10 bg-white/[0.045] hover:border-white/22 hover:bg-white/[0.08]"
+                  ? "border-emerald-400/55 bg-emerald-500/14 ring-1 ring-emerald-400/30"
+                  : "border-white/10 bg-white/[0.055] hover:border-white/22 hover:bg-white/[0.09]"
               }`}
             >
               <div className="text-[10px] font-medium uppercase tracking-wider text-slate-400">{kpi.label}</div>
@@ -1051,11 +1051,11 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
                               e.stopPropagation();
                               if (card.ticker_short) applySingleChip("ticker", card.ticker_short);
                             }}
-                            className="rounded-md bg-slate-950/80 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-300 ring-1 ring-white/15 backdrop-blur-md hover:bg-emerald-500/30"
+                            className="rounded-md bg-slate-950/90 px-2 py-0.5 font-mono text-[11px] font-semibold text-emerald-300 ring-1 ring-white/15 hover:bg-emerald-500/30"
                           >
                             {card.ticker_short || card.ticker_full || "N/A"}
                           </button>
-                          <span className="rounded-md bg-slate-950/75 px-1.5 py-0.5 font-mono text-[11px] text-slate-200 ring-1 ring-white/10 backdrop-blur-md">
+                          <span className="rounded-md bg-slate-950/88 px-1.5 py-0.5 font-mono text-[11px] text-slate-200 ring-1 ring-white/10">
                             {card.interval_norm || "—"}
                           </span>
                         </div>
@@ -1068,7 +1068,7 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
                             }}
                             aria-label={`Inspect chart for ${card.name}`}
                             title="Pan & zoom chart"
-                            className="press-feedback flex h-8 w-8 items-center justify-center rounded-full bg-slate-950/78 text-slate-200 ring-1 ring-white/15 backdrop-blur-md hover:bg-emerald-500/30 hover:text-emerald-200"
+                            className="press-feedback flex h-8 w-8 items-center justify-center rounded-full bg-slate-950/90 text-slate-200 ring-1 ring-white/15 hover:bg-emerald-500/30 hover:text-emerald-200"
                           >
                             <Maximize2 className="h-3.5 w-3.5" />
                           </button>
@@ -1076,7 +1076,7 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
                             type="button"
                             onClick={(e) => handleQuickStar(e, card)}
                             aria-label={card.review_starred ? "Remove bookmark" : "Bookmark strategy"}
-                            className="press-feedback flex h-8 w-8 items-center justify-center rounded-full bg-slate-950/78 text-slate-300 ring-1 ring-white/10 backdrop-blur-md hover:bg-slate-900 hover:text-amber-300"
+                            className="press-feedback flex h-8 w-8 items-center justify-center rounded-full bg-slate-950/90 text-slate-300 ring-1 ring-white/12 hover:bg-slate-900 hover:text-amber-300"
                           >
                             <Star className={`h-3.5 w-3.5 ${card.review_starred ? "fill-amber-400 text-amber-400" : ""}`} />
                           </button>
@@ -1084,7 +1084,7 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
                       </div>
 
                       <div className="pointer-events-none absolute inset-x-0 bottom-0 flex items-center justify-between bg-gradient-to-t from-slate-950/85 via-slate-950/30 to-transparent px-2.5 py-2 text-[10px]">
-                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-950/75 px-2 py-0.5 font-medium ring-1 ring-white/10 backdrop-blur-md">
+                        <span className="inline-flex items-center gap-1 rounded-full bg-slate-950/90 px-2 py-0.5 font-medium ring-1 ring-white/12">
                           {card.has_source ? (
                             <>
                               <Code2 className="h-3 w-3 text-emerald-400" />
@@ -1097,7 +1097,7 @@ export function StrategyExplorer({ authEnabled, userName }: StrategyExplorerProp
                             </>
                           )}
                         </span>
-                        <span className="rounded-full bg-slate-950/75 px-2 py-0.5 text-sky-200 ring-1 ring-white/10 backdrop-blur-md">
+                        <span className="rounded-full bg-slate-950/90 px-2 py-0.5 text-sky-200 ring-1 ring-white/12">
                           {card.market_group}
                         </span>
                       </div>
